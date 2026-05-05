@@ -1,0 +1,164 @@
+/* إعدادات Box Model من الدرس 2 */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: sans-serif;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+/* التعديل بناءً على اسم صورتك: images.jpg */
+.hero {
+    background: linear-gradient(rgba(0, 0, 0, 0.65), rgba(0, 0, 0, 0.65)), 
+                url('images.jpg'); /* تم تحديث الاسم هنا */
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    height: 100vh;
+    color: white;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-around;
+    padding: 25px;
+    background: rgba(0, 0, 0, 0.3);
+}
+
+.navbar ul {
+    display: flex;
+    list-style: none;
+}
+
+.navbar ul li a {
+    color: white;
+    text-decoration: none;
+    margin: 0 15px;
+}
+
+.hero-content {
+    flex-grow: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.hero-content h1 {
+    font-size: clamp(2.5rem, 7vw, 4.5rem); /* وظيفة clamp من الدرس 1 */
+    margin: 15px 0;
+    text-shadow: 2px 2px 8px rgba(0,0,0,0.7);
+}
+
+.btn-main {
+    background-color: #0056b3;
+    color: white;
+    padding: 12px 35px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 1.1rem;
+    transition: 0.3s;
+}
+
+.btn-main:hover {
+    background-color: #003d7a;
+}
+
+.social-icons {
+    margin-top: 25px;
+    font-size: 1.4rem;
+}
+
+.social-icons i {
+    margin: 0 12px;
+    cursor: pointer;
+}
+
+/* قسم الخدمات - Flexbox */
+.services {
+    padding: 70px 20px;
+    background: #fff;
+    text-align: center;
+}
+
+.services-container {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+    margin-top: 40px;
+}
+
+.service-card {
+    background: white;
+    padding: 35px;
+    width: 300px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    border-radius: 8px;
+}
+
+.service-card i {
+    font-size: 2.5rem;
+    color: #0056b3;
+    margin-bottom: 20px;
+}
+
+/* قسم المشاريع - CSS Grid */
+.projects {
+    background-color: #0a0a23;
+    padding: 70px 20px;
+    color: white;
+    text-align: center;
+}
+
+.projects-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr); /* شبكة 2x2 كما في الصورة */
+    gap: 20px;
+    max-width: 850px;
+    margin: 40px auto;
+}
+
+.project-card {
+    background: #1e1e3f;
+    height: 220px;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 1px solid #333;
+}
+
+/* قسم التواصل */
+.contact {
+    padding: 70px 20px;
+    text-align: center;
+}
+
+.contact-info {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    margin-top: 30px;
+}
+
+.main-footer {
+    background: #000;
+    color: #888;
+    padding: 20px;
+    text-align: center;
+}
+
+/* استجابة الموبايل */
+@media (max-width: 650px) {
+    .projects-grid {
+        grid-template-columns: 1fr;
+    }
+}
